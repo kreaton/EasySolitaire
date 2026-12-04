@@ -101,6 +101,10 @@ The app is served from an `easysolitaire` sub-path: `<base href>` in [`wwwroot/i
 | `art/icon.svg` | The icon artwork |
 | `tools/make-icons.ps1` | Renders the artwork to the icon sizes and copies the 512 px icon to the KidsGames front page (`KidsGames/billeder`) |
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each deployed version. It is rebuilt from the commit history after every deploy (`.github/workflows/changelog.yml`).
+
 ## License & Authorship
 
 This project is distributed under the terms of the [MIT License](LICENSE).
